@@ -186,7 +186,6 @@ Documentation is not available in this image. Please refer to the
 
 Mirrors of this repository are available at the following locations.
 
-* [Chaosdorf](https://chaosdorf.de/git/derf/Travel-Status-DE-HAFAS)
 * [Codeberg](https://codeberg.org/derf/Travel-Status-DE-HAFAS)
 * [Finalrewind](https://git.finalrewind.org/derf/Travel-Status-DE-HAFAS)
 * [GitHub](https://github.com/derf/Travel-Status-DE-HAFAS)

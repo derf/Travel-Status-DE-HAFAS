@@ -23,7 +23,7 @@ use Travel::Status::DE::HAFAS::Product;
 use Travel::Status::DE::HAFAS::Services;
 use Travel::Status::DE::HAFAS::StopFinder;
 
-our $VERSION = '6.25';
+our $VERSION = '6.26';
 
 # {{{ Endpoint Definition
 
@@ -913,7 +913,7 @@ monitors
 
 =head1 VERSION
 
-version 6.25
+version 6.26
 
 =head1 DESCRIPTION
 

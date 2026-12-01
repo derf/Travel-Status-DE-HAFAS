@@ -1,3 +1,8 @@
+Travel::Status::DE::HAFAS 6.26 - Tue Dec 01 2026
+
+    * Update VBB service definition
+    * hafas-m: handle undefined operators during product name changes
+
 Travel::Status::DE::HAFAS 6.25 - Thu Feb 05 2026
 
     * Update service definitions. Fixes BVG service.
