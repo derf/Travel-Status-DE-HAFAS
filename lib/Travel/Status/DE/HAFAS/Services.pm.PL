@@ -112,7 +112,6 @@ my %hafas_instance = (
 			'ch/bls',
 			lang => 'deu',
 		),
-		stopfinder => 'https://bls.hafas.de/bin/ajax-stopfinder.exe',
 	},
 	BVG => {
 		load_instance( 'de/bvg', lang => 'deu' ),
@@ -129,7 +128,6 @@ my %hafas_instance = (
 	},
 	DB => {
 		load_instance('de/db'),
-		stopfinder => 'https://reiseauskunft.bahn.de/bin/ajax-getstop.exe',
 		salt       => 'bdI8UVj40K5fvxwf',
 		languages  => [qw[de en fr es]],
 		request    => {
@@ -164,7 +162,6 @@ my %hafas_instance = (
 	mobiliteit => { load_instance( 'lu/mobiliteit-lu', lang => 'deu' ) },
 	NAHSH      => {
 		load_instance('de/nahsh'),
-		stopfinder => 'https://nah.sh.hafas.de/bin/ajax-getstop.exe',
 	},
 	NASA => {
 		load_instance( 'de/nasa', lang => 'deu' ),
@@ -193,10 +190,7 @@ my %hafas_instance = (
 	SaarVV   => { load_instance( 'de/saarvv',   lang => 'deu' ), },
 	STV      => { load_instance( 'at/stv', lang => 'deu', ver => '1.32' ), },
 	TPG      => { load_instance( 'ch/tpg', lang => 'deu', ver => '1.40' ), },
-	VBB      => {
-		load_instance( 'de/vbb', lang => 'deu' ),
-		stopfinder => 'https://fahrinfo.vbb.de/bin/ajax-getstop.exe',
-	},
+	VBB => { load_instance( 'de/vbb', lang => 'deu' ), },
 	VBN => {
 		load_instance(
 			'de/vbn',
