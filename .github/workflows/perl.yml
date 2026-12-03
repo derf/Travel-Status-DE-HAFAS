@@ -30,7 +30,9 @@ jobs:
       - name: perl -V
         run: perl -V
       - name: Install Dependencies
-        run: curl -sL https://raw.githubusercontent.com/skaji/cpm/master/cpm | perl - install -g --show-build-log-on-failure
+        run: |
+          curl -fsSL --retry 3 --retry-delay 2 https://raw.githubusercontent.com/skaji/cpm/master/cpm | perl - install -g --show-build-log-on-failure
+          cpanm --notest Module::Build
       - name: Prepare Build
         run: perl Build.PL
       - name: build
